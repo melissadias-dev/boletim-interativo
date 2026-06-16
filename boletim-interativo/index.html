@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boletim Interativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container">
+        <h1>Boletim Interativo</h1>
+
+        <p>Preencha os dados abaixo para calcular sua média.</p>
+
+        <label for="nome">Nome do aluno</label>
+        <input id="nome" type="text" placeholder="Ex.: Ana Souza">
+
+        <label for="curso">Curso</label>
+        <input id="curso" type="text" placeholder="Ex.: Desenvolvimento de Sistemas">
+
+        <label for="nota1">Primeira nota</label>
+        <input id="nota1" type="number" step="0.1" placeholder="Ex.: 7.5">
+
+        <label for="nota2">Segunda nota</label>
+        <input id="nota2" type="number" step="0.1" placeholder="Ex.: 8.0">
+
+         <label for="nota3">Terceira nota</label>
+        <input id="nota3" type="number" step="0.1" placeholder="Ex.: 7.0">
+
+        <button id="calcular">Calcular média</button>
+        <button id="limpar" class="secundario">Limpar</button>
+
+        <p id="resultado"></p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
